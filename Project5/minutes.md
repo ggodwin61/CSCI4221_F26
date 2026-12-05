@@ -4,11 +4,11 @@ Garret Godwin
 
 **Group:** 1
 
-**Meeting date:** Pending actual meeting record
+**Meeting date:** Tuesday, December 1, 2026 | 11:00AM - 12:00PM
 
-**Attendees:** Pending attendance confirmation
+**Attendees:** Jada, Amairah
 
-## Topics for the first meeting
+## Topics for the meeting
 
 - Progress report on the native iPhone and Android app.
 - Issues with the Expo SDK and local Node.js version.
@@ -17,7 +17,7 @@ Garret Godwin
 
 ## My status notes for the meeting
 
-I used ChatGPT to generate and refine the React Native implementation. My focus is the building and room data from my Project 2 backend assignment. I used the existing BCB directory to support the search and floor map, and brought my Settings prototype into the native app. After updating the project to SDK 58 and running Metro with Node 22, I confirmed the app runs through Expo Go on both my iPhone and my Android phone. Both platform bundles exported successfully.
+I used Codex to generate and refine the React Native implementation. My focus is the building and room data from my Project 2 backend assignment. I used the existing BCB directory to support the search and floor map, and brought my Settings prototype into the native app. After updating the project to SDK 58 and running Metro with Node 22, I confirmed the app runs through Expo Go on both my iPhone and my Android phone. Both platform bundles exported successfully.
 
 ## Product backlog status for discussion
 

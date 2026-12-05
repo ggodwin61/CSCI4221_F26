@@ -36,14 +36,6 @@ Open the displayed QR code with the iPhone Camera or Expo Go on Android. Use Exp
 
 Garret confirmed Campus Navigator runs through Expo Go on a physical iPhone and a physical Android phone. Metro exported the iOS and Android bundles successfully.
 
-## Group repository setup
-
-The instructor's Group 1 repository was cloned on November 17, 2026. The checkout used to review the team materials was at commit `03fe93938b78b1cc9a6d371743aeaa3db26e27d7`. [Group 1 repository](https://github.com/CSCI4221ASU/Fall26_G1/tree/03fe93938b78b1cc9a6d371743aeaa3db26e27d7)
-
 ```sh
 git clone https://github.com/CSCI4221ASU/Fall26_G1.git
 ```
-
-The course requires each student to watch the first nine assigned React Native tutorial videos. Viewing is a student activity and is pending confirmation here.
-
-Submit the [personal repository link](https://github.com/ggodwin61/CSCI4221_F26) in GeorgiaView.

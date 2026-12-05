@@ -1,6 +1,6 @@
 # Campus Navigator — Project 5 AI implementation prompt
 
-**Prepared for ChatGPT · Garret Godwin · Group 1**
+**Garret Godwin · Group 1**
 
 ## Section 1. Application brief
 
@@ -39,7 +39,6 @@ Use the prototype images for layout and color. Use the repository's directory fo
 | User story GP-1-1 | As a new professor, I want to search for my assigned classroom using its room number and building so that I can find the correct floor and room inside the building before my class begins. | [User story](../Project-3/user_story.md) |
 | Team frontend work | Jada documented implementing the building details, floor selection, floor list, and Settings. Amirah documented the BCB interior mockup. | [Jada's progress](https://github.com/CSCI4221ASU/Fall26_G1/blob/03fe93938b78b1cc9a6d371743aeaa3db26e27d7/Project3/Jada/Project-2/JadaG1_minutes_4.md), [Amirah's progress](https://github.com/CSCI4221ASU/Fall26_G1/blob/03fe93938b78b1cc9a6d371743aeaa3db26e27d7/Project3/Amirah/amirahminutes_3.md) |
 
-Garret's is the only complete feature, persona, scenario, and user-story set found in the cloned Group 1 Project 3 folder. The other members' available notes are linked above.
 
 ## Section 5. Architecture from Project 4 and implementation requirements
 
