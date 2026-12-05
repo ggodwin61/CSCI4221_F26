@@ -13,7 +13,7 @@ Garret Godwin
 - Progress report on the native iPhone and Android app.
 - Issues with the Expo SDK and local Node.js version.
 - Product backlog status and ownership updates.
-- Schedule the next group check-in in three days and rotate the minutes writer.
+
 
 ## My status notes for the meeting
 
@@ -29,3 +29,9 @@ I used Codex to generate and refine the React Native implementation. My focus is
 | Verify both native platforms | Confirmed on physical iPhone and Android phones through Expo Go | 5 | Not recorded | Garret Godwin | Pending |
 
 The topics above are a proposed agenda and the status notes are an individual work record. Add the actual attendance, discussion, decisions, and next meeting date after confirming them.
+
+## Future work
+- Outdoor location assistance. Use the phone's location to show where users are on campus and guide them to the Billy C. Black Building
+- Indoor wayfinding. Let users select a building entrance as their starting point and follow the floor map to a room.  This gives them a way to navigate when GPS is unreliable indoors.
+- Accessible routes. Offer step-free directions and makr accessible entrances and elevators as more floors are added.
+- Manual fallback. Keep building search and floor maps available when users decline location access or lose their signal.
